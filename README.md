@@ -18,9 +18,14 @@ I turn manual business processes into working software, using LLMs, RAG and work
 
 ## Selected work
 
-### Salon management platform with a Claude assistant
-A multi-tenant web app with online booking, point of sale, reporting and Meta Ads integration. The assistant works through a streaming tool-use loop, and its proposed changes appear as approval cards. Tested with Vitest and Playwright.
-`Next.js` `TypeScript` `Supabase` `Claude API`
+### [AI-Powered Salon Management SaaS](https://github.com/guneykilicel/ai-powered-salon-management-saas) · [live](https://igncreative.com)
+A multi-tenant SaaS used by hair salons: each salon gets its own website, online booking, point of sale and revenue reports. It also has a **Claude AI agent that manages the salon's Facebook and Instagram ads**.
+- The agent reads real campaign results and proposes changes through a streaming tool-use loop with 11 tools.
+- Anything that spends money becomes an approval card. The server re-validates it before applying, and new campaigns are always created paused.
+- Data isolation is enforced with Postgres row-level security.
+- 151 unit tests, plus Playwright end-to-end tests that run against mock Meta and Claude servers.
+
+`Next.js 16` `TypeScript` `Supabase` `Claude API` `Meta Marketing API` `Playwright`
 
 ### RAG-based HR assistant
 Answers HR questions from company documents: PDFs are split into semantic chunks, embedded, and retrieved by similarity search.
@@ -34,12 +39,13 @@ Natural-language questions about stock levels, with anomaly alerts sent to Teleg
 Two-way sync between the app and Google Calendar that prevents double bookings and automates customer onboarding.
 `n8n` `Next.js` `Supabase` `Google Calendar API`
 
-*These repositories are not public. Details available on request.*
+*The salon platform is public. The other projects are not public; details are available on request.*
 
 ## Public code
 
 | Project | What it shows | Stack |
 |---|---|---|
+| [AI-Powered Salon Management SaaS](https://github.com/guneykilicel/ai-powered-salon-management-saas) | Production multi-tenant SaaS with an AI agent and human approval before actions | Next.js 16, Supabase, Claude API, Meta API |
 | [Student Admin](https://github.com/guneykilicel/student-admin-ASP.NET-Core-API-app-with-angular) | Layered full-stack CRUD application | ASP.NET Core, EF Core, SQL Server, Angular |
 | [Portakal](https://github.com/guneykilicel/portakal) | JWT auth, database triggers and stored procedures | PostgreSQL, Express, React, Node.js |
 | [Netflix-style Movie Browser](https://github.com/guneykilicel/netflix-angular-tmdb-api) | Third-party API and Google sign-in | Angular 17, TMDB API |
