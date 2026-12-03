@@ -19,13 +19,18 @@ A multi-tenant web app for hair salons. *(Private repository, walkthrough availa
 
 `Next.js` `React` `TypeScript` `Supabase` `Claude API` `Vercel`
 
-## Tech stack
+## Technologies I work with
 
-- **AI & automation:** Claude API, tool use, n8n
-- **Frontend:** TypeScript, JavaScript, React, Next.js, Angular, Tailwind CSS
-- **Backend:** Node.js, ASP.NET Core Web API, Entity Framework Core
-- **Data:** PostgreSQL, Supabase, SQL Server, Firebase
-- **Mobile:** Java (Android)
+| Area | Technologies |
+|---|---|
+| **AI & LLMs** | Claude API, OpenAI API, LangChain, RAG, Prompt Engineering, Tool Use |
+| **Vector databases** | Supabase pgvector, Pinecone |
+| **Automation** | n8n, Make, Webhooks |
+| **Frontend** | TypeScript, JavaScript, React, Next.js (Server Components), Angular, Tailwind CSS, Zustand, Redux |
+| **Backend & APIs** | Node.js, ASP.NET Core Web API, Entity Framework Core, REST, GraphQL, Zod |
+| **Data** | PostgreSQL, Supabase, SQL Server, Firebase |
+| **DevOps & testing** | Docker, GitHub Actions, Git, Jest, Vitest, Playwright |
+| **Mobile** | Java (Android) |
 
 ## More projects
 
